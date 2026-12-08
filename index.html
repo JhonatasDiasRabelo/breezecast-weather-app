@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>BreezeCast</title>
+</head>
+
+<body>
+    <div id="container">
+        <form action="" id="search">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="search" name="city_name" id="city-name" placeholder="Procurar cidade">
+            <button type="submit">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </form>
+
+        <div id="weather">
+            <h1 id="title">Nome cidade</h1>
+            <div id="infos">
+
+                <div id="temp">
+                    <img src="" alt="" id="temp-img">
+
+                    <div>
+                        <p id="temp-value">
+                            32 <sup>°</sup>
+                        </p>
+                        <p id="temp-description">
+                            Ensolarado
+                        </p>
+                    </div>
+                </div>
+
+                <div id="order-info">
+                    <div class="info">
+                        <i class="fa-solid fa-temperature-high" id="temp-max-icon"></i>
+
+                        <div>
+                            <h2>Temp. Max</h2>
+                            <p id="temp-max">
+                                32 <sup>°</sup>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info">
+                        <i class="fa-solid fa-temperature-low" id="temp-min-icon"></i>
+
+                        <div>
+                            <h2>Temp. Min</h2>
+                            <p id="temp-min">
+                                20 <sup>°</sup>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info">
+                        <i class="fa-solid fa-droplet" id="umidity-icon"></i>
+
+                        <div>
+                            <h2>Umidade</h2>
+                            <p id="umidity">
+                                50%
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info">
+                        <i class="fa-solid fa-wind" id="wind-icon"></i>
+
+                        <div>
+                            <h2>Vento</h2>
+                            <p id="wind">
+                                50Km/h
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="alert">
+
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>
